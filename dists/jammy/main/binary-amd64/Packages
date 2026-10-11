@@ -4,6 +4,29 @@ Section: httpd
 Installed-Size: 6423
 Maintainer: NGINX Packaging <nginx-packaging@f5.com>
 Architecture: amd64
+Version: 1.30.5-1~jammy+danny516
+Replaces: nginx-common, nginx-core
+Provides: httpd, nginx, nginx-r1.30.5
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.1.4), lsb-base (>= 3.0-6)
+Recommends: logrotate
+Conflicts: nginx-common, nginx-core
+Filename: pool/main/n/nginx/nginx_1.30.5-1~jammy+danny516_amd64.deb
+Size: 1751366
+MD5sum: 4cd276159937b2d81c485aa137bc92c1
+SHA1: f4e4a9f6f89cb4ab50791e9aa9a403d37512ddb9
+SHA256: df0e39fe418d5d946cf9e27fa653a750f04b8cf5c5e20e3d0c3962a1f92ae44d
+SHA512: 1ed1ab2a0136b792b503ea19f7e6451cc0251c782692abb0895e9bfd241b9425c07e74302e788ba7379c47403ef6ebc79017df0f4c356c674ac4245d4401d1ca
+Description: high performance web server
+ nginx [engine x] is an HTTP and reverse proxy server, as well as
+ a mail proxy server.
+Homepage: https://nginx.org
+
+Package: nginx
+Priority: optional
+Section: httpd
+Installed-Size: 6423
+Maintainer: NGINX Packaging <nginx-packaging@f5.com>
+Architecture: amd64
 Version: 1.30.5-1~jammy+danny515
 Replaces: nginx-common, nginx-core
 Provides: httpd, nginx, nginx-r1.30.5
